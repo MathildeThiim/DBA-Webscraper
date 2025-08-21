@@ -1,4 +1,4 @@
-## 📬 DBA Disc Golf Scraper
+## 📬 DBA Produkt Scraper
 
 En Python-baseret web scraper, der automatisk henter og sorterer produkt annoncer fra dba.dk. Projektet sender automatisk de nyeste annoncer (seneste 30 dage) via e-mail – komplet med pris, placering, dato og billede.
 
