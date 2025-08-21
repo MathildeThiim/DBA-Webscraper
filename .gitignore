@@ -1,0 +1,19 @@
+# Ignorer miljøvariabler og følsomme data
+.env
+
+# Ignorer pycache og midlertidige filer
+__pycache__/
+*.py[cod]
+*.log
+
+# Ignorer IDE-specifikke filer
+.idea/
+*.iml
+
+# Ignorer virtuelle miljøer
+venv/
+.venv/
+
+# Ignorer databasefiler eller store outputfiler
+*.sqlite3
+*.db
